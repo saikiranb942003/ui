@@ -1,26 +1,39 @@
 .navbar {
     /* width: 1280px; */
-    height: 78px;
-    justify-content: space-between;
-    padding-top: 24px;
-    padding-bottom: 24px;
-    padding-left: 42px;
-    padding-right: 42px;
-    background: #FFFFFF;
+    /* height: 78px; */
+    /* justify-content: space-between; */
+    /* padding-top: 24px; */
+    /* padding-bottom: 24px; */
+    /* padding-left: 42px; */
+    /* padding-right: 42px; */
+    /* background: #FFFFFF; */
+    /* width: 100%; 
+    
 }
 
 .navbar .container {
+     /* width: 10; */
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    /* gap: 16px; */
+}
+
+@media (max-width:768px) {
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+    }
 }
 
 .navbar .container .logo{
-    width: 49px;
-    height: 30px;
-    font-family: 'Epilogue';
+    /* width: 49px; */
+    /* height: 30px; */
+    font-family: 'Epilogue',sans-serif;
     font-weight: 600;
-    font-size: 20px;
-    line-height: 30px;
+    font-size: 1.5rem;
+    /* line-height: 30px; */
     letter-spacing: 0;
     color: #2D2D2D;
 
@@ -29,22 +42,22 @@
 .navbar .container nav {
     display: flex;
     flex-direction: row;
-    width: 209px;
-    height: 27px;
-    gap: 24px;
+    /* width: 209px; */
+    /* height: 27px; */
+    /* gap: 24px; */
 }
 
 .navbar .container nav a {
     color: #2D2D2D;
     font-weight: 400;
-    size: 17px;
-    width: 51px;
-    height: 27px;
+    /* size: 17px; */
+    /* width: 51px; */
+    /* height: 27px; */
     text-decoration: none;
     font-family: 'Epilogue',sans-serif;
     font-weight: 400;
-    font-size: 17px;
-    line-height: 27px;
+    font-size: 1rem;
+    /* line-height: 27px; */
     letter-spacing: 0;
 
 }
@@ -56,7 +69,7 @@
     flex-direction: row;
     justify-content: space-between;
     /* width: 100vw; */
-    height: 444px;
+    /* height: 444px; */
     padding-top: 42px;
     padding-bottom: 42px;
     padding-left: 24px;
@@ -68,8 +81,8 @@
 .header-section .container {
     display: flex;
     flex-direction: column;
-    width: 620px;
-    height: 328px;
+    /* width: 620px; */
+    /* height: 328px; */
     min-width: 320px;
     max-width: 620px;
     gap: 48px;
@@ -78,16 +91,16 @@
 }
 
 .header-section .container .text {
-    width: 620px;
-    height: 202px;
+    /* width: 620px; */
+    /* height: 202px; */
     gap: 24px;
     display: flex;
     flex-direction: column;
 }
 
 .header-section .container .text h5 {
-    width: 620px;
-    height: 30px;
+    /* width: 620px; */
+    /* height: 30px; */
     font-family: 'Epilogue',sans-serif;
     font-weight: 600;
     line-height: 30px;
@@ -97,8 +110,8 @@
 }
 
 .header-section .container .text h1 {
-    width: 620px;
-    height: 70px;
+    /* width: 620px; */
+    /* height: 70px; */
     font-size: 68px;
     font-weight: 600;
     font-family: 'Epilogue',sans-serif;
@@ -108,8 +121,8 @@
 }
 
 .header-section .container .text p{
-    width: 620px;
-    height: 54px;
+    /* width: 620px; */
+    /* height: 54px; */
     font-family: 'Epilogue',sans-serif;
     font-size: 17px;
     line-height: 27px;
@@ -118,8 +131,8 @@
 }
 
 .header-section .container button {
-    height: 78px;
-    width: 211px;
+    /* height: 78px; */
+    /* width: 211px; */
     padding-top: 24px;
     padding-bottom: 24px;
     padding-left: 64px;
@@ -139,15 +152,9 @@
     justify-content: center;
 }
 
-.header-section .container .text {
-    width: 620px;
-    height: 202px;
-    gap: 24px;
-}
-
 .header-section img {
-    width: 480px;
-    height: 360px;
+    /* width: 480px; */
+    /* height: 360px; */
     min-width: 320px;
     max-width: 480px;
 }
@@ -155,7 +162,7 @@
 /* logo Bar  */
 .logo-bar {
     
-    height: 130.83px;
+    /* height: 130.83px; */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -209,7 +216,7 @@
 
 /* skills section  */
 .skills-section {
-    height: 513px;
+    /* height: 513px; */
     display: flex;
     flex-direction: column;
     padding-top: 42px;
@@ -221,17 +228,17 @@
 }
 
 .skills-section .cards-section {
-    width: 1232px;
-    height: 429px;
+    /* width: 1232px; */
+    /* height: 429px; */
     gap: 24px;
     display: flex;
 } 
 .skills-section .cards-section .card {
     display: flex;
     flex-direction: column;
-    width: 394.67px;
+    /* width: 394.67px; */
     min-width: 320px;
-    height: 429px;
+    /* height: 429px; */
     padding-top: 64px;
     padding-bottom: 64px;
     padding-left: 42px;
@@ -243,21 +250,21 @@
 }
 
 .skills-section .cards-section .card img {
-    width: 124px;
-    height: 124px;
+    /* width: 124px; */
+    /* height: 124px; */
 }
 
 .skills-section .cards-section .card .title{
-    width: 310.67px;
-    height: 135px;
+    /* width: 310.67px; */
+    /* height: 135px; */
     gap: 12px;
     display: flex;
     flex-direction: column;
 }
 
 .skills-section .cards-section .card .title h3 {
-    width: 310.67px;
-    height: 42px;
+    /* width: 310.67px; */
+    /* height: 42px; */
     font-family: 'Epilogue', sans-serif;
     font-weight: 600;
     font-size: 27px;
@@ -268,8 +275,8 @@
 }
 
 .skills-section .cards-section .card .title p{
-    width: 310.67px;
-    height: 81px;
+    /* width: 310.67px; */
+    /* height: 81px; */
      font-family: 'Epilogue', sans-serif;
     font-weight: 400;
     font-size: 17px;
@@ -284,7 +291,7 @@
     display: flex;
     flex-direction: column;
     
-    height: 1030px;
+    /* height: 1030px; */
     padding-top: 42px;
     padding-bottom: 42px;
     padding-right: 24px;
@@ -294,19 +301,21 @@
 }
 
 .gallery-section .cards-section .card {
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 419px;
+    /* height: 419px; */
     min-width: 320px;
     gap: 24px;
-    width: 394.67px;
+    /* width: 394.67px; */
 }
 
 .gallery-section .cards-section .card img {
-    width: 394.67px;
-    height: 330px;
+    /* width: 394.67px; */
+    /* height: 330px; */
+    display: block;
 }
 
 .gallery-section .cards-section .card .text {
@@ -314,14 +323,14 @@
     flex-direction: column;
     /* align-items: center; */
     /* justify-content: center; */
-    width: 394.67px;
-    height: 65px;
+    /* width: 394.67px; */
+    /* height: 65px; */
     gap: 8px;
 }
 
 .gallery-section .cards-section .card .text h4 {
-    width: 394.67px;
-    height: 30px;
+    /* width: 394.67px; */
+    /* height: 30px; */
     font-family: 'Epilogue', sans-serif;
     font-weight: 600;
     font-size: 20px;
@@ -332,7 +341,7 @@
 
 .gallery-section .cards-section .card .text p{
     width: 394.67px;
-    height: 27px;
+    /* height: 27px; */
      font-family: 'Epilogue', sans-serif;
     font-weight: 400;
     font-size: 17px;
@@ -343,7 +352,7 @@
 
 /* testimonial-section */
 .testimonial-section {
-    height: 852px;
+    /* height: 852px; */
     display: flex;
     flex-direction: column;
     padding-top: 42px;
@@ -357,15 +366,15 @@
 .testimonial-section .cards-section {
     display: flex;
     /* width: auto; */
-    height: 684px;
+    /* height: 684px; */
     gap: 24px;
 }
 
 .testimonial-section .cards-section .card {
     display: flex;
     flex-direction: column;
-    height: 330px;
-    width: 394.67px;
+    /* height: 330px; */
+    /* width: 394.67px; */
     min-width: 320px;
     padding: 42px;
     gap: 68px;
@@ -379,8 +388,8 @@
     font-size: 20px;
     /* font-style: ; */
     color: #2D2D2D;
-    width: 310.67px;
-    height: 90px;
+    /* width: 310.67px; */
+    /* height: 90px; */
     font-family: 'Epilogue', sans-serif;
     font-weight: 600;
     font-size: 20px;
@@ -391,22 +400,22 @@
 .testimonial-section .cards-section .card .client-info {
     display: flex;
     flex-direction: row;
-    width: 310.67px;
-    height: 88px;
+    /* width: 310.67px; */
+    /* height: 88px; */
     gap: 16px;
 
 }
 
 .testimonial-section .cards-section .card .client-info img {
-    width: 50px;
+    /* width: 50px; */
     height: 50px;
 }
 
 .testimonial-section .cards-section .card .client-info .text {
     display: flex;
     flex-direction: column;
-    height: 88px;
-    width: 244px;
+    /* height: 88px; */
+    /* width: 244px; */
     gap: 11px;
 }
 
@@ -419,13 +428,13 @@
 .testimonial-section .cards-section .card .client-info .name {
     display: flex;
     flex-direction: column;
-    width: 244.67px;
-    height: 57px;
+    /* width: 244.67px; */
+    /* height: 57px; */
 }
 
 .testimonial-section .cards-section .card .client-info .name p{
-    width: 244.67px;
-    height: 27px;
+    /* width: 244.67px; */
+    /* height: 27px; */
     font-family: 'Epilogue',sans-serif;
     font-weight: 400;
     font-size: 17px;
@@ -438,7 +447,7 @@
 .contact-section {
     display: flex;
     flex-direction: column;
-    height: 426px;
+    /* height: 426px; */
     padding-top: 42px;
     padding-bottom: 42px;
     padding-right: 24px;
@@ -448,8 +457,8 @@
 }
 
 .contact-section .text {
-    width: 626px;
-    height: 42px;
+    /* width: 626px; */
+    /* height: 42px; */
     font-family: 'Epilogue', sans-serif;
     font-weight: 600;
     font-size: 32px;
@@ -461,8 +470,8 @@
 .contact-section .contact-section-content .contact-info {
     display: flex;
     flex-direction: column;
-    width: 570px;
-    height: 159px;
+    /* width: 570px; */
+    /* height: 159px; */
     min-width: 320px;
     gap: 42px;
 }
@@ -470,15 +479,15 @@
 .contact-section .contact-section-content .contact-info .title {
     display: flex;
     flex-direction: column;
-    width: 570px;
-    height: 81px;
+    /* width: 570px; */
+    /* height: 81px; */
     gap: 42px;
     
 }
 
 .contact-section .contact-section-content .contact-info .title p{
-    width: 570px;
-    height: 81px;
+    /* width: 570px; */
+    /* height: 81px; */
     font-family: 'Epilogue', sans-serif;
     font-weight: 400;
     font-size: 17px;
@@ -490,16 +499,16 @@
 .contact-section .contact-section-content .contact-info .img {
     display: flex;
     flex-direction: row;
-    width: 570px;
-    height: 36px;
+    /* width: 570px; */
+    /* height: 36px; */
     gap: 24px;
 }
 
 .contact-section .contact-section-content .contact-form {
     display: flex;
     flex-direction: column;
-    width: 520px;
-    height: 232px;
+    /* width: 520px; */
+    /* height: 232px; */
     min-width: 320px;
     max-width: 520px;
     gap: 24px;
@@ -530,17 +539,17 @@
 
 }
 
-.contact-section .contact-section-content .input-feilds input::placeholder {
+/* .contact-section .contact-section-content .input-feilds input::placeholder {
     font-family: 'Epilogue', sans-serif;
     font-weight: 400;
     font-size: 17px;
     line-height: 27px;
     letter-spacing: 0;
     color: #2D2D2D;
-}
+} */
 
 .contact-section .contact-section-content .contact-form .contact {
-    height: 78px;
+    /* height: 78px; */
     width: 211px;
     padding-top: 24px;
     padding-bottom: 24px;
@@ -600,4 +609,4 @@ h2 {
 }
 
 
-
+ 
